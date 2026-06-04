@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #0b0f19;
+  --color-slate-card: #1e293b;
+  --color-cool-white: #f8fafc;
+  --color-muted-silver: #94a3b8;
+  --color-electric-cyan: #06b6d4;
+  --font-space: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: #0b0f19;
+  color: #f8fafc;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-space-grotesk {
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+}
+
+.glow-cyan {
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+}
+
+.glow-cyan-strong {
+  box-shadow:
+    0 0 20px rgba(6, 182, 212, 0.45),
+    0 0 40px rgba(139, 92, 246, 0.15);
+}
+
+.glass-panel {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-navbar {
+  background: rgba(30, 41, 59, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-navbar-scrolled {
+  background: rgba(30, 41, 59, 0.55);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+@keyframes waveform-pulse {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.waveform-bar {
+  animation: waveform-pulse 1.2s ease-in-out infinite;
+}
+
+.waveform-bar:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.waveform-bar:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.waveform-bar:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.waveform-bar:nth-child(5) {
+  animation-delay: 0.6s;
+}
